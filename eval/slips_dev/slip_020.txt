@@ -1,0 +1,10 @@
+Sahyadri Packaging
+SALARY SLIP
+Employee Name: Mohan Yadav    UAN: 112976799922
+Month: June 2026    Date of Payment: 06/07/2026
+Basic 8,900    Employee PF 1,410
+DA 2,850    ESI 106
+HRA 950    Professional Tax 200
+Overtime 1,410
+Gross Earnings 14,110    Total Deductions 1,716
+Net Pay 12,394

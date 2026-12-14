@@ -1,0 +1,9 @@
+Patil Auto Components
+SALARY SLIP
+Employee Name: Rahul Pawar    UAN: 794019050114
+Month: January 2026    Date of Payment: 05/02/2026
+Basic 13,400    Employee PF 1,608
+ESI 116
+HRA 2,050    Professional Tax 200
+Gross Earnings 15,450    Total Deductions 1,924
+Net Pay 13,526

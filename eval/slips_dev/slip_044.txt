@@ -1,0 +1,9 @@
+Sahyadri Packaging
+SALARY SLIP
+Employee Name: Kavita More    UAN: 814055236333
+Month: October 2026    Date of Payment: 06/11/2026
+Basic 7,950    Employee PF 1,254
+DA 2,500    ESI 83
+HRA 600    Professional Tax 200
+Gross Earnings 11,050    Total Deductions 1,537
+Net Pay 9,513

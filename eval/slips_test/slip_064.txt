@@ -1,0 +1,9 @@
+Pune Precision Tools
+SALARY SLIP
+Employee Name: Anita Shinde    UAN: 744134497857
+Month: March 2026    Date of Payment: 04/04/2026
+Basic 8,850    Employee PF 1,248
+DA 1,550    ESI 92
+HRA 1,800    Professional Tax 200
+Gross Earnings 12,200    Total Deductions 1,540
+Net Pay 10,660

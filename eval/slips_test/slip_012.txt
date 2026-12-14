@@ -1,0 +1,10 @@
+Nashik Wire Works
+SALARY SLIP
+Employee Name: Anita Shinde    UAN: 190821057263
+Month: October 2026    Date of Payment: 05/11/2026
+Basic 12,300    Employee PF 1,476
+ESI 110
+HRA 1,100    Professional Tax 200
+Overtime 1,180
+Gross Earnings 14,580    Total Deductions 1,786
+Net Pay 12,794

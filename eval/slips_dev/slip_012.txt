@@ -1,0 +1,10 @@
+Patil Auto Components
+SALARY SLIP
+Employee Name: Kavita More    UAN: 128405785248
+Month: March 2026    Date of Payment: 01/04/2026
+Basic 11,350    Employee PF 1,362
+ESI 93
+HRA 800    Professional Tax 200
+Overtime 200
+Gross Earnings 12,350    Total Deductions 1,655
+Net Pay 10,695

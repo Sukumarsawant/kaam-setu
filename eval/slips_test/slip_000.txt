@@ -1,0 +1,9 @@
+Sahyadri Packaging
+SALARY SLIP
+Employee Name: Imran Shaikh    UAN: 483025461707
+Month: November 2026    Date of Payment: 05/12/2026
+Basic 8,350    Employee PF 1,002
+ESI 67
+HRA 500    Professional Tax 175
+Gross Earnings 8,850    Total Deductions 1,244
+Net Pay 7,606

@@ -1,0 +1,9 @@
+Deccan Plastics
+SALARY SLIP
+Employee Name: Sunita Jadhav    UAN: 428884645551
+Month: March 2026    Date of Payment: 05/04/2026
+Basic 11,000    Employee PF 1,614
+DA 2,450    ESI 114
+HRA 1,650    Professional Tax 200
+Gross Earnings 15,100    Total Deductions 1,928
+Net Pay 13,172

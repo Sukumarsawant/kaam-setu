@@ -1,0 +1,9 @@
+Pune Precision Tools
+SALARY SLIP
+Employee Name: Ramesh Patil    UAN: 100683180147
+Month: August 2026    Date of Payment: 04/09/2026
+Basic 13,500    Employee PF 1,620
+ESI 114
+HRA 1,650    Professional Tax 200
+Gross Earnings 15,150    Total Deductions 1,934
+Net Pay 13,216

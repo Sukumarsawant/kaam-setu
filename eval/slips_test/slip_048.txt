@@ -1,0 +1,10 @@
+Nashik Wire Works
+SALARY SLIP
+Employee Name: Mohan Yadav    UAN: 531427280717
+Month: July 2026    Date of Payment: 02/08/2026
+Basic 11,350    Employee PF 1,362
+ESI 98
+HRA 850    Professional Tax 200
+Overtime 770
+Gross Earnings 12,970    Total Deductions 1,660
+Net Pay 11,310

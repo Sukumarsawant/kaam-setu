@@ -1,0 +1,1706 @@
+[
+ {
+  "file": "slip_000.txt",
+  "format": "txt",
+  "faults": [],
+  "expect": [],
+  "truth": {
+   "employer": "Nashik Wire Works",
+   "employee": "Ramesh Patil",
+   "uan": "657957930388",
+   "month": "February 2026",
+   "pay_date": "02/03/2026",
+   "basic": 11100,
+   "da": 1450,
+   "hra": 650,
+   "overtime": 380,
+   "gross": 13580,
+   "epf": 1506,
+   "esi": 102,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1808,
+   "net": 11772
+  }
+ },
+ {
+  "file": "slip_001.pdf",
+  "format": "pdf",
+  "faults": [
+   "no_pay_date"
+  ],
+  "expect": [
+   "pay_date"
+  ],
+  "truth": {
+   "employer": "Pune Precision Tools",
+   "employee": "Ramesh Patil",
+   "uan": "722026593455",
+   "month": "February 2026",
+   "pay_date": null,
+   "basic": 7450,
+   "da": 1250,
+   "hra": 1800,
+   "overtime": 0,
+   "gross": 10500,
+   "epf": 1044,
+   "esi": 79,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1323,
+   "net": 9177
+  }
+ },
+ {
+  "file": "slip_002.png",
+  "format": "png",
+  "faults": [
+   "no_pay_date"
+  ],
+  "expect": [
+   "pay_date"
+  ],
+  "truth": {
+   "employer": "Sahyadri Packaging",
+   "employee": "Rahul Pawar",
+   "uan": "256419011138",
+   "month": "September 2026",
+   "pay_date": null,
+   "basic": 7750,
+   "da": 2800,
+   "hra": 650,
+   "overtime": 0,
+   "gross": 11200,
+   "epf": 1266,
+   "esi": 84,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1550,
+   "net": 9650
+  }
+ },
+ {
+  "file": "slip_003.jpg",
+  "format": "photo",
+  "faults": [
+   "uan_missing",
+   "epf_rate"
+  ],
+  "expect": [
+   "epf_rate",
+   "uan"
+  ],
+  "truth": {
+   "employer": "Patil Auto Components",
+   "employee": "Ramesh Patil",
+   "uan": null,
+   "month": "February 2026",
+   "pay_date": "04/03/2026",
+   "basic": 10900,
+   "da": 0,
+   "hra": 800,
+   "overtime": 0,
+   "gross": 11700,
+   "epf": 872,
+   "esi": 88,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1160,
+   "net": 10540
+  }
+ },
+ {
+  "file": "slip_004.txt",
+  "format": "txt",
+  "faults": [],
+  "expect": [],
+  "truth": {
+   "employer": "Deccan Plastics",
+   "employee": "Sunita Jadhav",
+   "uan": "428884645551",
+   "month": "March 2026",
+   "pay_date": "05/04/2026",
+   "basic": 11000,
+   "da": 2450,
+   "hra": 1650,
+   "overtime": 0,
+   "gross": 15100,
+   "epf": 1614,
+   "esi": 114,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1928,
+   "net": 13172
+  }
+ },
+ {
+  "file": "slip_005.pdf",
+  "format": "pdf",
+  "faults": [
+   "epf_rate"
+  ],
+  "expect": [
+   "epf_rate"
+  ],
+  "truth": {
+   "employer": "Pune Precision Tools",
+   "employee": "Mohan Yadav",
+   "uan": "476914050303",
+   "month": "September 2026",
+   "pay_date": "02/10/2026",
+   "basic": 13300,
+   "da": 2050,
+   "hra": 1400,
+   "overtime": 0,
+   "gross": 16750,
+   "epf": 1228,
+   "esi": 126,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1554,
+   "net": 15196
+  }
+ },
+ {
+  "file": "slip_006.png",
+  "format": "png",
+  "faults": [
+   "earnings_sum",
+   "net_pay"
+  ],
+  "expect": [
+   "earnings_sum",
+   "net_pay"
+  ],
+  "truth": {
+   "employer": "Om Sai Garments",
+   "employee": "Pooja Gaikwad",
+   "uan": "620850423169",
+   "month": "June 2026",
+   "pay_date": "06/07/2026",
+   "basic": 7500,
+   "da": 0,
+   "hra": 2250,
+   "overtime": 0,
+   "gross": 11200,
+   "epf": 900,
+   "esi": 74,
+   "pt": 175,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1149,
+   "net": 8801
+  }
+ },
+ {
+  "file": "slip_007.jpg",
+  "format": "photo",
+  "faults": [
+   "deductions_sum"
+  ],
+  "expect": [
+   "deductions_sum"
+  ],
+  "truth": {
+   "employer": "Sahyadri Packaging",
+   "employee": "Sunita Jadhav",
+   "uan": "166544904714",
+   "month": "June 2026",
+   "pay_date": "02/07/2026",
+   "basic": 12700,
+   "da": 1900,
+   "hra": 1600,
+   "overtime": 0,
+   "gross": 16200,
+   "epf": 1752,
+   "esi": 122,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 2624,
+   "net": 13576
+  }
+ },
+ {
+  "file": "slip_008.txt",
+  "format": "txt",
+  "faults": [],
+  "expect": [],
+  "truth": {
+   "employer": "Konkan Food Products",
+   "employee": "Mohan Yadav",
+   "uan": "575965182681",
+   "month": "July 2026",
+   "pay_date": "05/08/2026",
+   "basic": 12050,
+   "da": 2250,
+   "hra": 750,
+   "overtime": 0,
+   "gross": 15050,
+   "epf": 1716,
+   "esi": 113,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 2029,
+   "net": 13021
+  }
+ },
+ {
+  "file": "slip_009.pdf",
+  "format": "pdf",
+  "faults": [
+   "net_pay"
+  ],
+  "expect": [
+   "net_pay"
+  ],
+  "truth": {
+   "employer": "Patil Auto Components",
+   "employee": "Mohan Yadav",
+   "uan": "354052892093",
+   "month": "March 2026",
+   "pay_date": "06/04/2026",
+   "basic": 10550,
+   "da": 3250,
+   "hra": 1600,
+   "overtime": 0,
+   "gross": 15400,
+   "epf": 1656,
+   "esi": 116,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1972,
+   "net": 11578
+  }
+ },
+ {
+  "file": "slip_010.png",
+  "format": "png",
+  "faults": [
+   "no_pay_date",
+   "net_pay"
+  ],
+  "expect": [
+   "net_pay",
+   "pay_date"
+  ],
+  "truth": {
+   "employer": "Nashik Wire Works",
+   "employee": "Kavita More",
+   "uan": "241532477888",
+   "month": "September 2026",
+   "pay_date": null,
+   "basic": 9300,
+   "da": 1800,
+   "hra": 500,
+   "overtime": 0,
+   "gross": 11600,
+   "epf": 1332,
+   "esi": 87,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1619,
+   "net": 8231
+  }
+ },
+ {
+  "file": "slip_011.jpg",
+  "format": "photo",
+  "faults": [
+   "deductions_sum"
+  ],
+  "expect": [
+   "deductions_sum"
+  ],
+  "truth": {
+   "employer": "Pune Precision Tools",
+   "employee": "Ramesh Patil",
+   "uan": "173833105789",
+   "month": "November 2026",
+   "pay_date": "02/12/2026",
+   "basic": 12000,
+   "da": 2250,
+   "hra": 1750,
+   "overtime": 0,
+   "gross": 16000,
+   "epf": 1710,
+   "esi": 120,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 2380,
+   "net": 13620
+  }
+ },
+ {
+  "file": "slip_012.txt",
+  "format": "txt",
+  "faults": [],
+  "expect": [],
+  "truth": {
+   "employer": "Patil Auto Components",
+   "employee": "Kavita More",
+   "uan": "128405785248",
+   "month": "March 2026",
+   "pay_date": "01/04/2026",
+   "basic": 11350,
+   "da": 0,
+   "hra": 800,
+   "overtime": 200,
+   "gross": 12350,
+   "epf": 1362,
+   "esi": 93,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1655,
+   "net": 10695
+  }
+ },
+ {
+  "file": "slip_013.pdf",
+  "format": "pdf",
+  "faults": [
+   "epf_basic_only"
+  ],
+  "expect": [
+   "epf_basic_only"
+  ],
+  "truth": {
+   "employer": "Nashik Wire Works",
+   "employee": "Pooja Gaikwad",
+   "uan": "225081654955",
+   "month": "October 2026",
+   "pay_date": "04/11/2026",
+   "basic": 9650,
+   "da": 2950,
+   "hra": 950,
+   "overtime": 0,
+   "gross": 13550,
+   "epf": 1158,
+   "esi": 102,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1460,
+   "net": 12090
+  }
+ },
+ {
+  "file": "slip_014.png",
+  "format": "png",
+  "faults": [
+   "net_pay",
+   "deduction_limit"
+  ],
+  "expect": [
+   "deduction_limit",
+   "net_pay"
+  ],
+  "truth": {
+   "employer": "Konkan Food Products",
+   "employee": "Pooja Gaikwad",
+   "uan": "863769118139",
+   "month": "June 2026",
+   "pay_date": "02/07/2026",
+   "basic": 13150,
+   "da": 0,
+   "hra": 950,
+   "overtime": 460,
+   "gross": 14560,
+   "epf": 1578,
+   "esi": 110,
+   "pt": 200,
+   "advance": 8008,
+   "fine": 0,
+   "total_deductions": 9896,
+   "net": 2714
+  }
+ },
+ {
+  "file": "slip_015.jpg",
+  "format": "photo",
+  "faults": [
+   "uan_missing"
+  ],
+  "expect": [
+   "uan"
+  ],
+  "truth": {
+   "employer": "Konkan Food Products",
+   "employee": "Kavita More",
+   "uan": null,
+   "month": "February 2026",
+   "pay_date": "03/03/2026",
+   "basic": 11600,
+   "da": 0,
+   "hra": 2150,
+   "overtime": 960,
+   "gross": 14710,
+   "epf": 1392,
+   "esi": 111,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1703,
+   "net": 13007
+  }
+ },
+ {
+  "file": "slip_016.txt",
+  "format": "txt",
+  "faults": [],
+  "expect": [],
+  "truth": {
+   "employer": "Deccan Plastics",
+   "employee": "Anita Shinde",
+   "uan": "643389120696",
+   "month": "July 2026",
+   "pay_date": "03/08/2026",
+   "basic": 13900,
+   "da": 3450,
+   "hra": 1200,
+   "overtime": 0,
+   "gross": 18550,
+   "epf": 2082,
+   "esi": 140,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 2422,
+   "net": 16128
+  }
+ },
+ {
+  "file": "slip_017.pdf",
+  "format": "pdf",
+  "faults": [
+   "earnings_sum"
+  ],
+  "expect": [
+   "earnings_sum"
+  ],
+  "truth": {
+   "employer": "Nashik Wire Works",
+   "employee": "Pooja Gaikwad",
+   "uan": "503617468490",
+   "month": "October 2026",
+   "pay_date": "01/11/2026",
+   "basic": 7350,
+   "da": 1050,
+   "hra": 2000,
+   "overtime": 0,
+   "gross": 11050,
+   "epf": 1008,
+   "esi": 78,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1286,
+   "net": 9764
+  }
+ },
+ {
+  "file": "slip_018.png",
+  "format": "png",
+  "faults": [
+   "earnings_sum",
+   "no_pay_date"
+  ],
+  "expect": [
+   "earnings_sum",
+   "pay_date"
+  ],
+  "truth": {
+   "employer": "Shree Ganesh Textiles",
+   "employee": "Pooja Gaikwad",
+   "uan": "821164519235",
+   "month": "October 2026",
+   "pay_date": null,
+   "basic": 13000,
+   "da": 1600,
+   "hra": 1150,
+   "overtime": 1430,
+   "gross": 18080,
+   "epf": 1752,
+   "esi": 129,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 2081,
+   "net": 15999
+  }
+ },
+ {
+  "file": "slip_019.jpg",
+  "format": "photo",
+  "faults": [
+   "deductions_sum"
+  ],
+  "expect": [
+   "deductions_sum"
+  ],
+  "truth": {
+   "employer": "Om Sai Garments",
+   "employee": "Imran Shaikh",
+   "uan": "894933675151",
+   "month": "July 2026",
+   "pay_date": "02/08/2026",
+   "basic": 9550,
+   "da": 0,
+   "hra": 1850,
+   "overtime": 0,
+   "gross": 11400,
+   "epf": 1146,
+   "esi": 86,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1632,
+   "net": 9768
+  }
+ },
+ {
+  "file": "slip_020.txt",
+  "format": "txt",
+  "faults": [],
+  "expect": [],
+  "truth": {
+   "employer": "Sahyadri Packaging",
+   "employee": "Mohan Yadav",
+   "uan": "112976799922",
+   "month": "June 2026",
+   "pay_date": "06/07/2026",
+   "basic": 8900,
+   "da": 2850,
+   "hra": 950,
+   "overtime": 1410,
+   "gross": 14110,
+   "epf": 1410,
+   "esi": 106,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1716,
+   "net": 12394
+  }
+ },
+ {
+  "file": "slip_021.pdf",
+  "format": "pdf",
+  "faults": [
+   "esi_rate",
+   "pay_date"
+  ],
+  "expect": [
+   "esi_rate",
+   "pay_date"
+  ],
+  "truth": {
+   "employer": "Konkan Food Products",
+   "employee": "Anita Shinde",
+   "uan": "651014096081",
+   "month": "January 2026",
+   "pay_date": "23/02/2026",
+   "basic": 8300,
+   "da": 0,
+   "hra": 1850,
+   "overtime": 0,
+   "gross": 10150,
+   "epf": 996,
+   "esi": 256,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1452,
+   "net": 8698
+  }
+ },
+ {
+  "file": "slip_022.png",
+  "format": "png",
+  "faults": [
+   "net_pay",
+   "deductions_sum"
+  ],
+  "expect": [
+   "deductions_sum",
+   "net_pay"
+  ],
+  "truth": {
+   "employer": "Sahyadri Packaging",
+   "employee": "Ramesh Patil",
+   "uan": "584785008663",
+   "month": "March 2026",
+   "pay_date": "02/04/2026",
+   "basic": 8650,
+   "da": 1150,
+   "hra": 1950,
+   "overtime": 1270,
+   "gross": 13020,
+   "epf": 1176,
+   "esi": 98,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1874,
+   "net": 10296
+  }
+ },
+ {
+  "file": "slip_023.jpg",
+  "format": "photo",
+  "faults": [
+   "deduction_limit"
+  ],
+  "expect": [
+   "deduction_limit"
+  ],
+  "truth": {
+   "employer": "Om Sai Garments",
+   "employee": "Sunita Jadhav",
+   "uan": "717973757898",
+   "month": "November 2026",
+   "pay_date": "01/12/2026",
+   "basic": 13050,
+   "da": 0,
+   "hra": 2250,
+   "overtime": 0,
+   "gross": 15300,
+   "epf": 1566,
+   "esi": 115,
+   "pt": 200,
+   "advance": 8415,
+   "fine": 0,
+   "total_deductions": 10296,
+   "net": 5004
+  }
+ },
+ {
+  "file": "slip_024.txt",
+  "format": "txt",
+  "faults": [],
+  "expect": [],
+  "truth": {
+   "employer": "Patil Auto Components",
+   "employee": "Pooja Gaikwad",
+   "uan": "771413398083",
+   "month": "January 2026",
+   "pay_date": "05/02/2026",
+   "basic": 10500,
+   "da": 0,
+   "hra": 2100,
+   "overtime": 1350,
+   "gross": 13950,
+   "epf": 1260,
+   "esi": 105,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1565,
+   "net": 12385
+  }
+ },
+ {
+  "file": "slip_025.pdf",
+  "format": "pdf",
+  "faults": [
+   "earnings_sum"
+  ],
+  "expect": [
+   "earnings_sum"
+  ],
+  "truth": {
+   "employer": "Konkan Food Products",
+   "employee": "Anita Shinde",
+   "uan": "593234043345",
+   "month": "April 2026",
+   "pay_date": "02/05/2026",
+   "basic": 13550,
+   "da": 1600,
+   "hra": 1900,
+   "overtime": 1420,
+   "gross": 19370,
+   "epf": 1818,
+   "esi": 139,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 2157,
+   "net": 17213
+  }
+ },
+ {
+  "file": "slip_026.png",
+  "format": "png",
+  "faults": [
+   "esi_rate",
+   "deductions_sum"
+  ],
+  "expect": [
+   "deductions_sum",
+   "esi_rate"
+  ],
+  "truth": {
+   "employer": "Konkan Food Products",
+   "employee": "Sunita Jadhav",
+   "uan": "954256223806",
+   "month": "April 2026",
+   "pay_date": "02/05/2026",
+   "basic": 12650,
+   "da": 0,
+   "hra": 1250,
+   "overtime": 0,
+   "gross": 13900,
+   "epf": 1518,
+   "esi": 209,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 2327,
+   "net": 11573
+  }
+ },
+ {
+  "file": "slip_027.jpg",
+  "format": "photo",
+  "faults": [
+   "esi_rate"
+  ],
+  "expect": [
+   "esi_rate"
+  ],
+  "truth": {
+   "employer": "Deccan Plastics",
+   "employee": "Mohan Yadav",
+   "uan": "575480039105",
+   "month": "November 2026",
+   "pay_date": "05/12/2026",
+   "basic": 12950,
+   "da": 0,
+   "hra": 1750,
+   "overtime": 0,
+   "gross": 14700,
+   "epf": 1554,
+   "esi": 258,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 2012,
+   "net": 12688
+  }
+ },
+ {
+  "file": "slip_028.txt",
+  "format": "txt",
+  "faults": [],
+  "expect": [],
+  "truth": {
+   "employer": "Om Sai Garments",
+   "employee": "Pooja Gaikwad",
+   "uan": "120199881349",
+   "month": "June 2026",
+   "pay_date": "04/07/2026",
+   "basic": 9500,
+   "da": 2100,
+   "hra": 750,
+   "overtime": 0,
+   "gross": 12350,
+   "epf": 1392,
+   "esi": 93,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1685,
+   "net": 10665
+  }
+ },
+ {
+  "file": "slip_029.pdf",
+  "format": "pdf",
+  "faults": [
+   "pay_date"
+  ],
+  "expect": [
+   "pay_date"
+  ],
+  "truth": {
+   "employer": "Patil Auto Components",
+   "employee": "Sunita Jadhav",
+   "uan": "397493333287",
+   "month": "April 2026",
+   "pay_date": "14/05/2026",
+   "basic": 11200,
+   "da": 2650,
+   "hra": 2100,
+   "overtime": 0,
+   "gross": 15950,
+   "epf": 1662,
+   "esi": 120,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1982,
+   "net": 13968
+  }
+ },
+ {
+  "file": "slip_030.png",
+  "format": "png",
+  "faults": [
+   "deductions_sum",
+   "epf_rate"
+  ],
+  "expect": [
+   "deductions_sum",
+   "epf_rate"
+  ],
+  "truth": {
+   "employer": "Om Sai Garments",
+   "employee": "Kavita More",
+   "uan": "405326915267",
+   "month": "September 2026",
+   "pay_date": "01/10/2026",
+   "basic": 12400,
+   "da": 3150,
+   "hra": 1750,
+   "overtime": 580,
+   "gross": 17880,
+   "epf": 1244,
+   "esi": 135,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1879,
+   "net": 16001
+  }
+ },
+ {
+  "file": "slip_031.jpg",
+  "format": "photo",
+  "faults": [
+   "esi_rate"
+  ],
+  "expect": [
+   "esi_rate"
+  ],
+  "truth": {
+   "employer": "Patil Auto Components",
+   "employee": "Rahul Pawar",
+   "uan": "236849576452",
+   "month": "April 2026",
+   "pay_date": "04/05/2026",
+   "basic": 10400,
+   "da": 0,
+   "hra": 1300,
+   "overtime": 410,
+   "gross": 12110,
+   "epf": 1248,
+   "esi": 272,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1720,
+   "net": 10390
+  }
+ },
+ {
+  "file": "slip_032.txt",
+  "format": "txt",
+  "faults": [],
+  "expect": [],
+  "truth": {
+   "employer": "Konkan Food Products",
+   "employee": "Ramesh Patil",
+   "uan": "319821348108",
+   "month": "March 2026",
+   "pay_date": "03/04/2026",
+   "basic": 12300,
+   "da": 0,
+   "hra": 600,
+   "overtime": 0,
+   "gross": 12900,
+   "epf": 1476,
+   "esi": 97,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1773,
+   "net": 11127
+  }
+ },
+ {
+  "file": "slip_033.pdf",
+  "format": "pdf",
+  "faults": [
+   "net_pay"
+  ],
+  "expect": [
+   "net_pay"
+  ],
+  "truth": {
+   "employer": "Sahyadri Packaging",
+   "employee": "Rahul Pawar",
+   "uan": "981958653723",
+   "month": "November 2026",
+   "pay_date": "01/12/2026",
+   "basic": 10900,
+   "da": 0,
+   "hra": 1400,
+   "overtime": 1340,
+   "gross": 13640,
+   "epf": 1308,
+   "esi": 103,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1611,
+   "net": 11729
+  }
+ },
+ {
+  "file": "slip_034.png",
+  "format": "png",
+  "faults": [
+   "uan_missing"
+  ],
+  "expect": [
+   "uan"
+  ],
+  "truth": {
+   "employer": "Patil Auto Components",
+   "employee": "Imran Shaikh",
+   "uan": null,
+   "month": "August 2026",
+   "pay_date": "05/09/2026",
+   "basic": 7200,
+   "da": 0,
+   "hra": 2100,
+   "overtime": 0,
+   "gross": 9300,
+   "epf": 864,
+   "esi": 70,
+   "pt": 175,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1109,
+   "net": 8191
+  }
+ },
+ {
+  "file": "slip_035.jpg",
+  "format": "photo",
+  "faults": [
+   "net_pay"
+  ],
+  "expect": [
+   "net_pay"
+  ],
+  "truth": {
+   "employer": "Sahyadri Packaging",
+   "employee": "Imran Shaikh",
+   "uan": "482206726192",
+   "month": "November 2026",
+   "pay_date": "01/12/2026",
+   "basic": 10900,
+   "da": 0,
+   "hra": 1200,
+   "overtime": 0,
+   "gross": 12100,
+   "epf": 1308,
+   "esi": 91,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1599,
+   "net": 10001
+  }
+ },
+ {
+  "file": "slip_036.txt",
+  "format": "txt",
+  "faults": [],
+  "expect": [],
+  "truth": {
+   "employer": "Konkan Food Products",
+   "employee": "Anita Shinde",
+   "uan": "425097608860",
+   "month": "July 2026",
+   "pay_date": "01/08/2026",
+   "basic": 10250,
+   "da": 0,
+   "hra": 650,
+   "overtime": 410,
+   "gross": 11310,
+   "epf": 1230,
+   "esi": 85,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1515,
+   "net": 9795
+  }
+ },
+ {
+  "file": "slip_037.pdf",
+  "format": "pdf",
+  "faults": [
+   "pay_date"
+  ],
+  "expect": [
+   "pay_date"
+  ],
+  "truth": {
+   "employer": "Nashik Wire Works",
+   "employee": "Kavita More",
+   "uan": "454536980531",
+   "month": "May 2026",
+   "pay_date": "16/06/2026",
+   "basic": 12850,
+   "da": 0,
+   "hra": 1350,
+   "overtime": 0,
+   "gross": 14200,
+   "epf": 1542,
+   "esi": 107,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1849,
+   "net": 12351
+  }
+ },
+ {
+  "file": "slip_038.png",
+  "format": "png",
+  "faults": [
+   "pay_date"
+  ],
+  "expect": [
+   "pay_date"
+  ],
+  "truth": {
+   "employer": "Konkan Food Products",
+   "employee": "Anita Shinde",
+   "uan": "655116703577",
+   "month": "August 2026",
+   "pay_date": "12/09/2026",
+   "basic": 11550,
+   "da": 0,
+   "hra": 1550,
+   "overtime": 0,
+   "gross": 13100,
+   "epf": 1386,
+   "esi": 99,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1685,
+   "net": 11415
+  }
+ },
+ {
+  "file": "slip_039.jpg",
+  "format": "photo",
+  "faults": [
+   "no_pay_date",
+   "epf_rate"
+  ],
+  "expect": [
+   "epf_rate",
+   "pay_date"
+  ],
+  "truth": {
+   "employer": "Deccan Plastics",
+   "employee": "Sunita Jadhav",
+   "uan": "270727272009",
+   "month": "May 2026",
+   "pay_date": null,
+   "basic": 8800,
+   "da": 0,
+   "hra": 1750,
+   "overtime": 0,
+   "gross": 10550,
+   "epf": 704,
+   "esi": 80,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 984,
+   "net": 9566
+  }
+ },
+ {
+  "file": "slip_040.txt",
+  "format": "txt",
+  "faults": [],
+  "expect": [],
+  "truth": {
+   "employer": "Sahyadri Packaging",
+   "employee": "Ramesh Patil",
+   "uan": "789398004869",
+   "month": "October 2026",
+   "pay_date": "04/11/2026",
+   "basic": 11150,
+   "da": 3300,
+   "hra": 950,
+   "overtime": 920,
+   "gross": 16320,
+   "epf": 1734,
+   "esi": 123,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 2057,
+   "net": 14263
+  }
+ },
+ {
+  "file": "slip_041.pdf",
+  "format": "pdf",
+  "faults": [
+   "epf_basic_only"
+  ],
+  "expect": [
+   "epf_basic_only"
+  ],
+  "truth": {
+   "employer": "Shree Ganesh Textiles",
+   "employee": "Mohan Yadav",
+   "uan": "497873400285",
+   "month": "January 2026",
+   "pay_date": "01/02/2026",
+   "basic": 13450,
+   "da": 2000,
+   "hra": 2350,
+   "overtime": 0,
+   "gross": 17800,
+   "epf": 1614,
+   "esi": 134,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1948,
+   "net": 15852
+  }
+ },
+ {
+  "file": "slip_042.png",
+  "format": "png",
+  "faults": [
+   "uan_missing",
+   "earnings_sum"
+  ],
+  "expect": [
+   "earnings_sum",
+   "uan"
+  ],
+  "truth": {
+   "employer": "Shree Ganesh Textiles",
+   "employee": "Pooja Gaikwad",
+   "uan": null,
+   "month": "May 2026",
+   "pay_date": "06/06/2026",
+   "basic": 7600,
+   "da": 0,
+   "hra": 2200,
+   "overtime": 0,
+   "gross": 11150,
+   "epf": 912,
+   "esi": 74,
+   "pt": 175,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1161,
+   "net": 9989
+  }
+ },
+ {
+  "file": "slip_043.jpg",
+  "format": "photo",
+  "faults": [
+   "epf_rate"
+  ],
+  "expect": [
+   "epf_rate"
+  ],
+  "truth": {
+   "employer": "Deccan Plastics",
+   "employee": "Anita Shinde",
+   "uan": "816142110732",
+   "month": "April 2026",
+   "pay_date": "04/05/2026",
+   "basic": 13700,
+   "da": 1200,
+   "hra": 1300,
+   "overtime": 0,
+   "gross": 16200,
+   "epf": 1192,
+   "esi": 122,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1514,
+   "net": 14686
+  }
+ },
+ {
+  "file": "slip_044.txt",
+  "format": "txt",
+  "faults": [],
+  "expect": [],
+  "truth": {
+   "employer": "Sahyadri Packaging",
+   "employee": "Kavita More",
+   "uan": "814055236333",
+   "month": "October 2026",
+   "pay_date": "06/11/2026",
+   "basic": 7950,
+   "da": 2500,
+   "hra": 600,
+   "overtime": 0,
+   "gross": 11050,
+   "epf": 1254,
+   "esi": 83,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1537,
+   "net": 9513
+  }
+ },
+ {
+  "file": "slip_045.pdf",
+  "format": "pdf",
+  "faults": [
+   "pay_date"
+  ],
+  "expect": [
+   "pay_date"
+  ],
+  "truth": {
+   "employer": "Konkan Food Products",
+   "employee": "Sunita Jadhav",
+   "uan": "339196113983",
+   "month": "August 2026",
+   "pay_date": "26/09/2026",
+   "basic": 10850,
+   "da": 0,
+   "hra": 500,
+   "overtime": 0,
+   "gross": 11350,
+   "epf": 1302,
+   "esi": 86,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1588,
+   "net": 9762
+  }
+ },
+ {
+  "file": "slip_046.png",
+  "format": "png",
+  "faults": [
+   "epf_basic_only"
+  ],
+  "expect": [
+   "epf_basic_only"
+  ],
+  "truth": {
+   "employer": "Konkan Food Products",
+   "employee": "Sunita Jadhav",
+   "uan": "623712224590",
+   "month": "April 2026",
+   "pay_date": "01/05/2026",
+   "basic": 10650,
+   "da": 2450,
+   "hra": 1950,
+   "overtime": 500,
+   "gross": 15550,
+   "epf": 1278,
+   "esi": 117,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1595,
+   "net": 13955
+  }
+ },
+ {
+  "file": "slip_047.jpg",
+  "format": "photo",
+  "faults": [
+   "esi_rate"
+  ],
+  "expect": [
+   "esi_rate"
+  ],
+  "truth": {
+   "employer": "Patil Auto Components",
+   "employee": "Sunita Jadhav",
+   "uan": "920947525110",
+   "month": "April 2026",
+   "pay_date": "05/05/2026",
+   "basic": 7950,
+   "da": 2600,
+   "hra": 1350,
+   "overtime": 0,
+   "gross": 11900,
+   "epf": 1266,
+   "esi": 163,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1629,
+   "net": 10271
+  }
+ },
+ {
+  "file": "slip_048.txt",
+  "format": "txt",
+  "faults": [],
+  "expect": [],
+  "truth": {
+   "employer": "Pune Precision Tools",
+   "employee": "Ramesh Patil",
+   "uan": "100683180147",
+   "month": "August 2026",
+   "pay_date": "04/09/2026",
+   "basic": 13500,
+   "da": 0,
+   "hra": 1650,
+   "overtime": 0,
+   "gross": 15150,
+   "epf": 1620,
+   "esi": 114,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1934,
+   "net": 13216
+  }
+ },
+ {
+  "file": "slip_049.pdf",
+  "format": "pdf",
+  "faults": [
+   "esi_rate"
+  ],
+  "expect": [
+   "esi_rate"
+  ],
+  "truth": {
+   "employer": "Nashik Wire Works",
+   "employee": "Sunita Jadhav",
+   "uan": "464386017673",
+   "month": "July 2026",
+   "pay_date": "01/08/2026",
+   "basic": 12750,
+   "da": 2250,
+   "hra": 950,
+   "overtime": 0,
+   "gross": 15950,
+   "epf": 1800,
+   "esi": 261,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 2261,
+   "net": 13689
+  }
+ },
+ {
+  "file": "slip_050.png",
+  "format": "png",
+  "faults": [
+   "pay_date"
+  ],
+  "expect": [
+   "pay_date"
+  ],
+  "truth": {
+   "employer": "Pune Precision Tools",
+   "employee": "Imran Shaikh",
+   "uan": "184134873103",
+   "month": "February 2026",
+   "pay_date": "11/03/2026",
+   "basic": 8500,
+   "da": 0,
+   "hra": 1400,
+   "overtime": 0,
+   "gross": 9900,
+   "epf": 1020,
+   "esi": 75,
+   "pt": 175,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1270,
+   "net": 8630
+  }
+ },
+ {
+  "file": "slip_051.jpg",
+  "format": "photo",
+  "faults": [
+   "net_pay"
+  ],
+  "expect": [
+   "net_pay"
+  ],
+  "truth": {
+   "employer": "Pune Precision Tools",
+   "employee": "Kavita More",
+   "uan": "946923952753",
+   "month": "May 2026",
+   "pay_date": "03/06/2026",
+   "basic": 10550,
+   "da": 0,
+   "hra": 1400,
+   "overtime": 0,
+   "gross": 11950,
+   "epf": 1266,
+   "esi": 90,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1556,
+   "net": 8844
+  }
+ },
+ {
+  "file": "slip_052.txt",
+  "format": "txt",
+  "faults": [],
+  "expect": [],
+  "truth": {
+   "employer": "Sahyadri Packaging",
+   "employee": "Rahul Pawar",
+   "uan": "153625136643",
+   "month": "October 2026",
+   "pay_date": "05/11/2026",
+   "basic": 9600,
+   "da": 0,
+   "hra": 650,
+   "overtime": 0,
+   "gross": 10250,
+   "epf": 1152,
+   "esi": 77,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1429,
+   "net": 8821
+  }
+ },
+ {
+  "file": "slip_053.pdf",
+  "format": "pdf",
+  "faults": [
+   "epf_basic_only"
+  ],
+  "expect": [
+   "epf_basic_only"
+  ],
+  "truth": {
+   "employer": "Konkan Food Products",
+   "employee": "Rahul Pawar",
+   "uan": "819004193945",
+   "month": "May 2026",
+   "pay_date": "02/06/2026",
+   "basic": 8600,
+   "da": 1500,
+   "hra": 1800,
+   "overtime": 0,
+   "gross": 11900,
+   "epf": 1032,
+   "esi": 90,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1322,
+   "net": 10578
+  }
+ },
+ {
+  "file": "slip_054.png",
+  "format": "png",
+  "faults": [
+   "uan_missing"
+  ],
+  "expect": [
+   "uan"
+  ],
+  "truth": {
+   "employer": "Om Sai Garments",
+   "employee": "Anita Shinde",
+   "uan": null,
+   "month": "September 2026",
+   "pay_date": "04/10/2026",
+   "basic": 12000,
+   "da": 0,
+   "hra": 1000,
+   "overtime": 0,
+   "gross": 13000,
+   "epf": 1440,
+   "esi": 98,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1738,
+   "net": 11262
+  }
+ },
+ {
+  "file": "slip_055.jpg",
+  "format": "photo",
+  "faults": [
+   "net_pay"
+  ],
+  "expect": [
+   "net_pay"
+  ],
+  "truth": {
+   "employer": "Nashik Wire Works",
+   "employee": "Anita Shinde",
+   "uan": "385049700906",
+   "month": "February 2026",
+   "pay_date": "05/03/2026",
+   "basic": 9450,
+   "da": 0,
+   "hra": 1050,
+   "overtime": 1070,
+   "gross": 11570,
+   "epf": 1134,
+   "esi": 87,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1421,
+   "net": 8549
+  }
+ },
+ {
+  "file": "slip_056.txt",
+  "format": "txt",
+  "faults": [],
+  "expect": [],
+  "truth": {
+   "employer": "Om Sai Garments",
+   "employee": "Rahul Pawar",
+   "uan": "238985765485",
+   "month": "January 2026",
+   "pay_date": "06/02/2026",
+   "basic": 11900,
+   "da": 0,
+   "hra": 1700,
+   "overtime": 0,
+   "gross": 13600,
+   "epf": 1428,
+   "esi": 102,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1730,
+   "net": 11870
+  }
+ },
+ {
+  "file": "slip_057.pdf",
+  "format": "pdf",
+  "faults": [
+   "epf_rate"
+  ],
+  "expect": [
+   "epf_rate"
+  ],
+  "truth": {
+   "employer": "Pune Precision Tools",
+   "employee": "Pooja Gaikwad",
+   "uan": "125632538301",
+   "month": "July 2026",
+   "pay_date": "02/08/2026",
+   "basic": 13400,
+   "da": 0,
+   "hra": 750,
+   "overtime": 0,
+   "gross": 14150,
+   "epf": 1072,
+   "esi": 107,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 1379,
+   "net": 12771
+  }
+ },
+ {
+  "file": "slip_058.png",
+  "format": "png",
+  "faults": [
+   "deductions_sum"
+  ],
+  "expect": [
+   "deductions_sum"
+  ],
+  "truth": {
+   "employer": "Om Sai Garments",
+   "employee": "Pooja Gaikwad",
+   "uan": "960060609458",
+   "month": "September 2026",
+   "pay_date": "01/10/2026",
+   "basic": 13050,
+   "da": 2850,
+   "hra": 500,
+   "overtime": 0,
+   "gross": 16400,
+   "epf": 1908,
+   "esi": 123,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 2631,
+   "net": 13769
+  }
+ },
+ {
+  "file": "slip_059.jpg",
+  "format": "photo",
+  "faults": [
+   "pay_date",
+   "deductions_sum"
+  ],
+  "expect": [
+   "deductions_sum",
+   "pay_date"
+  ],
+  "truth": {
+   "employer": "Shree Ganesh Textiles",
+   "employee": "Mohan Yadav",
+   "uan": "723769167802",
+   "month": "January 2026",
+   "pay_date": "18/02/2026",
+   "basic": 13650,
+   "da": 0,
+   "hra": 1950,
+   "overtime": 410,
+   "gross": 16010,
+   "epf": 1638,
+   "esi": 121,
+   "pt": 200,
+   "advance": 0,
+   "fine": 0,
+   "total_deductions": 2959,
+   "net": 13051
+  }
+ }
+]

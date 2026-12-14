@@ -1,0 +1,9 @@
+Nashik Wire Works
+SALARY SLIP
+Employee Name: Imran Shaikh    UAN: 411461028472
+Month: June 2026    Date of Payment: 03/07/2026
+Basic 7,450    Employee PF 1,134
+DA 2,000    ESI 75
+HRA 550    Professional Tax 175
+Gross Earnings 10,000    Total Deductions 1,384
+Net Pay 8,616

@@ -1,0 +1,10 @@
+Deccan Plastics
+SALARY SLIP
+Employee Name: Anita Shinde    UAN: 849760488143
+Month: February 2026    Date of Payment: 04/03/2026
+Basic 9,400    Employee PF 1,128
+ESI 87
+HRA 1,150    Professional Tax 200
+Overtime 950
+Gross Earnings 11,500    Total Deductions 1,415
+Net Pay 10,085

@@ -1,0 +1,9 @@
+Om Sai Garments
+SALARY SLIP
+Employee Name: Rahul Pawar    UAN: 238985765485
+Month: January 2026    Date of Payment: 06/02/2026
+Basic 11,900    Employee PF 1,428
+ESI 102
+HRA 1,700    Professional Tax 200
+Gross Earnings 13,600    Total Deductions 1,730
+Net Pay 11,870

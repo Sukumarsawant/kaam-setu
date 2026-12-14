@@ -1,0 +1,10 @@
+Patil Auto Components
+SALARY SLIP
+Employee Name: Pooja Gaikwad    UAN: 771413398083
+Month: January 2026    Date of Payment: 05/02/2026
+Basic 10,500    Employee PF 1,260
+ESI 105
+HRA 2,100    Professional Tax 200
+Overtime 1,350
+Gross Earnings 13,950    Total Deductions 1,565
+Net Pay 12,385

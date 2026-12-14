@@ -1,0 +1,9 @@
+Sahyadri Packaging
+SALARY SLIP
+Employee Name: Rahul Pawar    UAN: 153625136643
+Month: October 2026    Date of Payment: 05/11/2026
+Basic 9,600    Employee PF 1,152
+ESI 77
+HRA 650    Professional Tax 200
+Gross Earnings 10,250    Total Deductions 1,429
+Net Pay 8,821

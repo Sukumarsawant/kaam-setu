@@ -1,0 +1,9 @@
+Patil Auto Components
+SALARY SLIP
+Employee Name: Imran Shaikh    UAN: 676822413592
+Month: February 2026    Date of Payment: 01/03/2026
+Basic 10,550    Employee PF 1,452
+DA 1,550    ESI 109
+HRA 2,400    Professional Tax 200
+Gross Earnings 14,500    Total Deductions 1,761
+Net Pay 12,739

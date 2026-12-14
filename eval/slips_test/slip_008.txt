@@ -1,0 +1,9 @@
+Pune Precision Tools
+SALARY SLIP
+Employee Name: Rahul Pawar    UAN: 494910579364
+Month: October 2026    Date of Payment: 02/11/2026
+Basic 8,750    Employee PF 1,422
+DA 3,100    ESI 104
+HRA 1,900    Professional Tax 200
+Gross Earnings 13,750    Total Deductions 1,726
+Net Pay 12,024

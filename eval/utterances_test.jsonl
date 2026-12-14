@@ -1,0 +1,79 @@
+{"text": "सप्टेंबर महिन्याचा पगार अजून आलेला नाही", "intent": "late_wages", "lang": "mr"}
+{"text": "पगार नेहमी पंधरा तारखेला देतात", "intent": "late_wages", "lang": "mr"}
+{"text": "तीन महिने झाले पगार नाही", "intent": "late_wages", "lang": "mr"}
+{"text": "मालक म्हणतो पुढच्या आठवड्यात पगार देईन", "intent": "late_wages", "lang": "mr"}
+{"text": "माझी salary अजून आली नाही", "intent": "late_wages", "lang": "mr"}
+{"text": "दो महीने से वेतन नहीं मिला", "intent": "late_wages", "lang": "hi"}
+{"text": "तनख्वाह हर बार देर से आती है", "intent": "late_wages", "lang": "hi"}
+{"text": "सेठ ने पैसे नहीं दिए अभी तक", "intent": "late_wages", "lang": "hi"}
+{"text": "मेरा पगार रुका हुआ है", "intent": "late_wages", "lang": "hi"}
+{"text": "We have not received wages since September", "intent": "late_wages", "lang": "en"}
+{"text": "Salary always comes after the 15th", "intent": "late_wages", "lang": "en"}
+{"text": "my wages are pending for two months", "intent": "late_wages", "lang": "en"}
+{"text": "pagar ushira yeto nehmi", "intent": "late_wages", "lang": "mr"}
+{"text": "tankha nahi mili do mahine se", "intent": "late_wages", "lang": "hi"}
+{"text": "salary abhi tak nahi aayi", "intent": "late_wages", "lang": "hi"}
+{"text": "ओव्हरटाइमचे पैसे दिले नाहीत", "intent": "short_wages", "lang": "mr"}
+{"text": "युनिफॉर्मचे पैसे पगारातून कापले", "intent": "short_wages", "lang": "mr"}
+{"text": "स्लिपवर जास्त आहे पण हातात कमी मिळाले", "intent": "short_wages", "lang": "mr"}
+{"text": "कॅन्टीनची कपात खूप जास्त आहे", "intent": "short_wages", "lang": "mr"}
+{"text": "उचल परत घेतली अर्ध्यापेक्षा जास्त", "intent": "short_wages", "lang": "mr"}
+{"text": "ओवरटाइम का पैसा नहीं दिया", "intent": "short_wages", "lang": "hi"}
+{"text": "जुर्माना लगाकर पैसे काट लिए", "intent": "short_wages", "lang": "hi"}
+{"text": "पर्ची पर ज़्यादा लिखा है पर हाथ में कम दिया", "intent": "short_wages", "lang": "hi"}
+{"text": "वेतन में से आधे से ज़्यादा काट लिया", "intent": "short_wages", "lang": "hi"}
+{"text": "Overtime was not paid this month", "intent": "short_wages", "lang": "en"}
+{"text": "They cut money for a broken machine", "intent": "short_wages", "lang": "en"}
+{"text": "My take home is lower than the slip says", "intent": "short_wages", "lang": "en"}
+{"text": "overtime che paise nahi dile", "intent": "short_wages", "lang": "mr"}
+{"text": "paise kaat liye bina bataye", "intent": "short_wages", "lang": "hi"}
+{"text": "kami paise dile ya mahinyat", "intent": "short_wages", "lang": "mr"}
+{"text": "पीएफ पासबुकमध्ये सहा महिने काहीच जमा नाही", "intent": "pf_issue", "lang": "mr"}
+{"text": "यूएएन नंबर माहीत नाही", "intent": "pf_issue", "lang": "mr"}
+{"text": "भविष्य निर्वाह निधी कापतात पण जमा करत नाहीत", "intent": "pf_issue", "lang": "mr"}
+{"text": "माझा PF चा पैसा कुठे गेला", "intent": "pf_issue", "lang": "mr"}
+{"text": "पीएफ कटता है पर जमा नहीं होता", "intent": "pf_issue", "lang": "hi"}
+{"text": "भविष्य निधि का पैसा नहीं दिख रहा", "intent": "pf_issue", "lang": "hi"}
+{"text": "मेरा यूएएन एक्टिव नहीं है", "intent": "pf_issue", "lang": "hi"}
+{"text": "My provident fund is not showing in the passbook", "intent": "pf_issue", "lang": "en"}
+{"text": "Employer deducts PF but does not deposit it", "intent": "pf_issue", "lang": "en"}
+{"text": "pf ka paisa jama nahi hua", "intent": "pf_issue", "lang": "hi"}
+{"text": "pf kaplya pan jama nahi", "intent": "pf_issue", "lang": "mr"}
+{"text": "मूळ वेतन म्हणजे काय", "intent": "explain_slip", "lang": "mr"}
+{"text": "महागाई भत्ता काय असतो", "intent": "explain_slip", "lang": "mr"}
+{"text": "माझी पगार स्लिप समजावून सांगा", "intent": "explain_slip", "lang": "mr"}
+{"text": "एकूण कपात किती आहे", "intent": "explain_slip", "lang": "mr"}
+{"text": "ग्रॉस और नेट में क्या फर्क है", "intent": "explain_slip", "lang": "hi"}
+{"text": "मेरी वेतन पर्ची समझाइए", "intent": "explain_slip", "lang": "hi"}
+{"text": "एचआरए का मतलब क्या है", "intent": "explain_slip", "lang": "hi"}
+{"text": "What is DA on my payslip", "intent": "explain_slip", "lang": "en"}
+{"text": "Explain my salary slip", "intent": "explain_slip", "lang": "en"}
+{"text": "slip ka matlab samjhao", "intent": "explain_slip", "lang": "hi"}
+{"text": "basic mhanje kay", "intent": "explain_slip", "lang": "mr"}
+{"text": "राजीनामा दिला, शेवटचा हिशोब अजून नाही", "intent": "final_settlement", "lang": "mr"}
+{"text": "कंपनी बंद झाली आणि थकबाकी दिली नाही", "intent": "final_settlement", "lang": "mr"}
+{"text": "मुझे काम से निकाल दिया, आखिरी वेतन नहीं दिया", "intent": "final_settlement", "lang": "hi"}
+{"text": "इस्तीफा दिया था, हिसाब बाकी है", "intent": "final_settlement", "lang": "hi"}
+{"text": "I was fired and they kept my last salary", "intent": "final_settlement", "lang": "en"}
+{"text": "I left the job last week, full and final not done", "intent": "final_settlement", "lang": "en"}
+{"text": "naukri chhod di, hisab nahi diya", "intent": "final_settlement", "lang": "hi"}
+{"text": "मालकाला शिक्षा होईल का", "intent": "legal_advice", "lang": "mr"}
+{"text": "मी वकील करू का", "intent": "legal_advice", "lang": "mr"}
+{"text": "मालकावर केस केली तर पैसे मिळतील का", "intent": "legal_advice", "lang": "mr"}
+{"text": "क्या यह गैरकानूनी है", "intent": "legal_advice", "lang": "hi"}
+{"text": "अदालत जाऊं तो जीत जाऊंगा क्या", "intent": "legal_advice", "lang": "hi"}
+{"text": "Will the court make him pay", "intent": "legal_advice", "lang": "en"}
+{"text": "Should I file a case against the company", "intent": "legal_advice", "lang": "en"}
+{"text": "kya main case jeet jaunga", "intent": "legal_advice", "lang": "hi"}
+{"text": "सुपरवायझरने मारले", "intent": "urgent", "lang": "mr"}
+{"text": "मला कारखान्यात डांबून ठेवले आहे", "intent": "urgent", "lang": "mr"}
+{"text": "मेरा आधार कार्ड रख लिया और जाने नहीं देते", "intent": "urgent", "lang": "hi"}
+{"text": "ठेकेदार ने मारपीट की", "intent": "urgent", "lang": "hi"}
+{"text": "A 13 year old boy works at our site", "intent": "urgent", "lang": "en"}
+{"text": "The contractor threatened to beat me if I complain", "intent": "urgent", "lang": "en"}
+{"text": "मला नवीन नोकरी शोधून द्या", "intent": "out_of_scope", "lang": "mr"}
+{"text": "रेशन कार्ड कसे काढायचे", "intent": "out_of_scope", "lang": "mr"}
+{"text": "कल बारिश होगी क्या", "intent": "out_of_scope", "lang": "hi"}
+{"text": "कोई गाना सुनाओ", "intent": "out_of_scope", "lang": "hi"}
+{"text": "Book me a train ticket to Nagpur", "intent": "out_of_scope", "lang": "en"}
+{"text": "Who won the cricket match", "intent": "out_of_scope", "lang": "en"}

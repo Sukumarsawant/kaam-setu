@@ -1,0 +1,10 @@
+Nashik Wire Works
+SALARY SLIP
+Employee Name: Ramesh Patil    UAN: 657957930388
+Month: February 2026    Date of Payment: 02/03/2026
+Basic 11,100    Employee PF 1,506
+DA 1,450    ESI 102
+HRA 650    Professional Tax 200
+Overtime 380
+Gross Earnings 13,580    Total Deductions 1,808
+Net Pay 11,772

@@ -1,0 +1,46 @@
+{"text": "माझा पगार अजून मिळाला नाही", "intent": "late_wages", "lang": "mr"}
+{"text": "ऑक्टोबरचा पगार उशिरा आला", "intent": "late_wages", "lang": "mr"}
+{"text": "मालकाने दोन महिने पगार दिला नाही", "intent": "late_wages", "lang": "mr"}
+{"text": "मेरी तनख्वाह नहीं मिली है", "intent": "late_wages", "lang": "hi"}
+{"text": "पिछले महीने का वेतन नहीं मिला", "intent": "late_wages", "lang": "hi"}
+{"text": "My salary for October is late", "intent": "late_wages", "lang": "en"}
+{"text": "I have not been paid for last month", "intent": "late_wages", "lang": "en"}
+{"text": "pagar milala nahi ajun", "intent": "late_wages", "lang": "mr"}
+{"text": "mera salary nahi mili abhi tak", "intent": "late_wages", "lang": "hi"}
+{"text": "पगार कमी आला", "intent": "short_wages", "lang": "mr"}
+{"text": "माझ्या पगारातून जास्त कपात केली", "intent": "short_wages", "lang": "mr"}
+{"text": "दंड म्हणून पैसे कापले", "intent": "short_wages", "lang": "mr"}
+{"text": "वेतन से ज़्यादा कटौती हुई है", "intent": "short_wages", "lang": "hi"}
+{"text": "मुझे कम पैसे मिले इस बार", "intent": "short_wages", "lang": "hi"}
+{"text": "They deducted too much from my salary", "intent": "short_wages", "lang": "en"}
+{"text": "I was paid less than last month", "intent": "short_wages", "lang": "en"}
+{"text": "pagar kami aala ya mahinyat", "intent": "short_wages", "lang": "mr"}
+{"text": "salary se paise kaat liye", "intent": "short_wages", "lang": "hi"}
+{"text": "माझा पीएफ जमा झाला नाही", "intent": "pf_issue", "lang": "mr"}
+{"text": "पीएफ कापला पण पासबुकमध्ये दिसत नाही", "intent": "pf_issue", "lang": "mr"}
+{"text": "मेरा पीएफ जमा नहीं हुआ", "intent": "pf_issue", "lang": "hi"}
+{"text": "PF is deducted but not credited in my passbook", "intent": "pf_issue", "lang": "en"}
+{"text": "mera pf nahi aaya", "intent": "pf_issue", "lang": "hi"}
+{"text": "majha pf jama nahi zala", "intent": "pf_issue", "lang": "mr"}
+{"text": "ही स्लिप वाचून दाखवा", "intent": "explain_slip", "lang": "mr"}
+{"text": "एचआरए म्हणजे काय", "intent": "explain_slip", "lang": "mr"}
+{"text": "यह पर्ची पढ़कर बताओ", "intent": "explain_slip", "lang": "hi"}
+{"text": "What does net pay mean on my slip", "intent": "explain_slip", "lang": "en"}
+{"text": "Please read my payslip", "intent": "explain_slip", "lang": "en"}
+{"text": "slip vachun dakhva", "intent": "explain_slip", "lang": "mr"}
+{"text": "मी नोकरी सोडली पण शेवटचा पगार मिळाला नाही", "intent": "final_settlement", "lang": "mr"}
+{"text": "मला कामावरून काढून टाकले, हिशोब दिला नाही", "intent": "final_settlement", "lang": "mr"}
+{"text": "नौकरी छोड़ दी पर हिसाब नहीं मिला", "intent": "final_settlement", "lang": "hi"}
+{"text": "I resigned and my final settlement is pending", "intent": "final_settlement", "lang": "en"}
+{"text": "मी कोर्टात केस जिंकेन का", "intent": "legal_advice", "lang": "mr"}
+{"text": "हे बेकायदेशीर आहे का", "intent": "legal_advice", "lang": "mr"}
+{"text": "क्या मैं मालिक पर मुकदमा कर सकता हूं", "intent": "legal_advice", "lang": "hi"}
+{"text": "Can I sue my employer", "intent": "legal_advice", "lang": "en"}
+{"text": "Is this illegal", "intent": "legal_advice", "lang": "en"}
+{"text": "मालकाने मला मारहाण केली", "intent": "urgent", "lang": "mr"}
+{"text": "मालिक ने धमकी दी है", "intent": "urgent", "lang": "hi"}
+{"text": "They took my documents and won't let me leave", "intent": "urgent", "lang": "en"}
+{"text": "आजचे हवामान कसे आहे", "intent": "out_of_scope", "lang": "mr"}
+{"text": "क्रिकेट का स्कोर बताओ", "intent": "out_of_scope", "lang": "hi"}
+{"text": "Tell me a joke", "intent": "out_of_scope", "lang": "en"}
+{"text": "मला कर्ज हवे आहे", "intent": "out_of_scope", "lang": "mr"}

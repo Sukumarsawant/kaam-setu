@@ -1,0 +1,9 @@
+Deccan Plastics
+SALARY SLIP
+Employee Name: Rahul Pawar    UAN: 683429870682
+Month: May 2026    Date of Payment: 02/06/2026
+Basic 11,150    Employee PF 1,338
+ESI 88
+HRA 500    Professional Tax 200
+Gross Earnings 11,650    Total Deductions 1,626
+Net Pay 10,024

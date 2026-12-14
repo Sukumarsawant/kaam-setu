@@ -1,0 +1,10 @@
+Nashik Wire Works
+SALARY SLIP
+Employee Name: Kavita More    UAN: 954339908142
+Month: March 2026    Date of Payment: 01/04/2026
+Basic 12,450    Employee PF 1,494
+ESI 109
+HRA 1,050    Professional Tax 200
+Overtime 970
+Gross Earnings 14,470    Total Deductions 1,803
+Net Pay 12,667
