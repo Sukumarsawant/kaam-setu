@@ -1,0 +1,15 @@
+fastapi==0.123.10
+uvicorn[standard]==0.57.0
+httpx==0.29.0
+pypdf==7.3.1
+python-multipart==0.0.34
+# Offline OCR. rapidocr-onnxruntime itself is in requirements-ocr.txt, installed with --no-deps,
+# because it asks for the desktop OpenCV build; the headless build below needs no system libraries.
+opencv-python-headless==5.1.0.95
+onnxruntime==1.32.0
+numpy==2.5.5
+pillow==13.0.0
+pyclipper==1.4.0
+PyYAML==6.0.4
+shapely==2.2.0
+six==1.17.0
