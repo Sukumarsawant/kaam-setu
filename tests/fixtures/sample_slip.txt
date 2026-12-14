@@ -1,0 +1,9 @@
+Sahyadri Packaging
+SALARY SLIP
+Employee Name: Sunita Jadhav    UAN: 100123456789
+Month: October 2026    Date of Payment: 14/11/2026
+Basic 9,000    Employee PF 1,080
+DA 2,500    ESI 112
+HRA 1,500    Professional Tax 200
+Gross Earnings 13,000    Total Deductions 1,392
+Net Pay 10,608

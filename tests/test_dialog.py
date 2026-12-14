@@ -1,3 +1,4 @@
+import pathlib
 import datetime as dt
 from kaamsetu import casefile, intents
 from kaamsetu.dialog import Session, say, read_slip, set_docs
@@ -81,7 +82,7 @@ def test_every_pathway_builds_in_every_language():
 def test_bare_month_updates_open_case():
     from kaamsetu import dialog, payslip
     s = dialog.Session(lang="mr")
-    dialog.read_slip(s, open("docs/demo/sample_slip.txt", "rb").read(), "slip.txt")
+    dialog.read_slip(s, open(pathlib.Path(__file__).parent / "fixtures" / "sample_slip.txt", "rb").read(), "slip.txt")
     dialog.say(s, "माझा पगार कमी आला")
     r = dialog.say(s, "सप्टेंबर")
     assert r["intent"] != "unknown"
