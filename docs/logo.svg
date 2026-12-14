@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Kaam Setu logo">
+<rect width="256" height="256" rx="48" fill="#fff7ed"/>
+<path d="M24 176Q128 40 232 176" fill="none" stroke="#ea580c" stroke-width="12" stroke-linecap="round"/>
+<path d="M24 176h208" stroke="#15803d" stroke-width="12" stroke-linecap="round"/>
+<path d="M64 176v-30M96 176v-58M128 176v-70M160 176v-58M192 176v-30" stroke="#ea580c" stroke-width="5" stroke-linecap="round"/>
+<rect x="112" y="52" width="32" height="50" rx="16" fill="#15803d"/>
+<path d="M104 88a24 24 0 0 0 48 0M128 112v12" fill="none" stroke="#15803d" stroke-width="5" stroke-linecap="round"/>
+<path d="M164 70q10 14 0 28M176 60q16 24 0 48" fill="none" stroke="#ea580c" stroke-width="5" stroke-linecap="round"/>
+<rect x="40" y="196" width="176" height="28" rx="6" fill="#fff" stroke="#15803d" stroke-width="4"/>
+<path d="M54 210h60M54 216h36M180 210h22" stroke="#9a3412" stroke-width="4" stroke-linecap="round"/>
+</svg>

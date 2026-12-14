@@ -1,4 +1,10 @@
-# Kaam Setu
+<p align="center"><img src="docs/logo.svg" width="128" alt="Kaam Setu logo"></p>
+
+<h1 align="center">Kaam Setu</h1>
+
+<p align="center"><em>Your wage slip, explained in your own language.</em></p>
+
+<p align="center"><a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue.svg"></a></p>
 
 **A voice-first helper for a worker in India who has a problem with wages or PF. Marathi first, Hindi second, English too.**
 
