@@ -1,0 +1,41 @@
+@font-face{font-family:"Noto Sans Devanagari";src:url(/static/fonts/noto-sans-devanagari-devanagari-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Noto Sans Devanagari";src:url(/static/fonts/noto-sans-devanagari-devanagari-600-normal.woff2) format("woff2");font-weight:600 700;font-display:swap}
+:root{--bg:#f6f3ec;--ink:#1f2a2e;--muted:#5d6b70;--accent:#0f6e5a;--accent2:#e48a1b;--card:#fff;--line:#e2ddd2;--ask:#fff3e0;--ok:#e8f5ef}
+*{box-sizing:border-box}body{margin:0;font-family:"Noto Sans Devanagari","Noto Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.55}
+header{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;background:var(--accent);color:#fff;gap:12px;flex-wrap:wrap}
+.brand{display:flex;gap:12px;align-items:center}.logo{width:44px;height:44px;border-radius:12px;background:var(--accent2);display:grid;place-items:center;font-weight:700;font-size:22px}
+h1{margin:0;font-size:22px}header p{margin:0;font-size:14px;opacity:.9}
+.langs button{background:transparent;color:#fff;border:1px solid #ffffff80;border-radius:20px;padding:6px 12px;margin-left:6px;font-size:15px;cursor:pointer}
+.langs button.on{background:#fff;color:var(--accent)}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:18px;padding:18px;max-width:1280px;margin:0 auto}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr);padding:10px}}
+main *{overflow-wrap:anywhere}
+.chat{background:var(--card);border:1px solid var(--line);border-radius:16px;display:flex;flex-direction:column;min-height:70vh}
+#log{flex:1;overflow:auto;padding:16px;display:flex;flex-direction:column;gap:10px;max-height:68vh}
+.msg{max-width:88%;padding:10px 14px;border-radius:14px;white-space:pre-wrap}
+.msg.bot{background:#eef4f2;align-self:flex-start;border-top-left-radius:4px}
+.msg.me{background:var(--accent);color:#fff;align-self:flex-end;border-top-right-radius:4px}
+.msg .chips{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:13px;border:1px solid var(--accent);color:var(--accent);background:#fff;border-radius:12px;padding:2px 8px;cursor:pointer}
+.chip.slip{border-color:var(--muted);color:var(--muted);cursor:default}
+.speak{float:right;margin-left:8px;background:none;border:none;font-size:18px;cursor:pointer}
+#composer{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line);align-items:center}
+#text{flex:1;padding:12px;border-radius:12px;border:1px solid var(--line);font-size:17px}
+#composer button,.row button{padding:11px 16px;border-radius:12px;border:none;background:var(--accent);color:#fff;font-size:16px;cursor:pointer}
+#mic{background:var(--accent2)!important;font-size:20px}#mic.live{animation:pulse 1s infinite}
+@keyframes pulse{50%{opacity:.5}}
+.upload{background:#f0ebe0;border-radius:12px;padding:11px 12px;cursor:pointer;font-size:15px}.upload input{display:none}
+.status{margin:0 14px 10px;color:var(--muted);font-size:14px;min-height:1em}
+.case{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.case h2{margin:0 0 4px;font-size:20px}.case h3{font-size:15px;margin:16px 0 6px;color:var(--muted);text-transform:uppercase;letter-spacing:.03em}
+.authority{margin:0;color:var(--muted)}.next{background:var(--ask);border-left:4px solid var(--accent2);padding:8px 10px;border-radius:8px;font-weight:600}
+.case ul,.case ol{padding-left:20px;margin:0}.docs{list-style:none;padding-left:0!important}.docs li{padding:4px 0}
+.docs .req{color:var(--accent2);font-size:13px;margin-left:4px}.missing{color:#b3261e}
+#caseFindings li{background:var(--ask);padding:6px 8px;border-radius:8px;margin:4px 0;list-style:none}#caseFindings{padding-left:0}
+.note{font-size:14px;color:var(--muted);margin:0 0 6px}textarea{width:100%;font:inherit;font-size:15px;padding:10px;border-radius:10px;border:1px solid var(--line)}
+.row{display:flex;gap:8px;margin-top:8px}.sources li{font-size:14px;margin:4px 0}.sources a{color:var(--accent)}
+dialog{border:none;border-radius:14px;max-width:560px;padding:20px}blockquote{margin:8px 0;padding:8px 12px;border-left:4px solid var(--accent);background:#f3f7f6}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:10px 20px 24px}
+#text{min-width:0}
+#composer button,#composer .upload{white-space:nowrap;overflow-wrap:normal;flex-shrink:0}
+@media(max-width:480px){#composer{gap:6px;padding:10px}#composer button,#composer .upload{padding:10px 11px}#text{padding:10px}}

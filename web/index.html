@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="mr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaam Setu</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="logo">का</span><div><h1>Kaam Setu</h1><p id="tagline"></p></div></div>
+  <nav class="langs" aria-label="Language">
+    <button data-lang="mr">मराठी</button><button data-lang="hi">हिंदी</button><button data-lang="en">English</button>
+  </nav>
+</header>
+<main>
+  <section class="chat" aria-live="polite">
+    <div id="log"></div>
+    <form id="composer">
+      <label class="upload" title=""><input id="file" type="file" accept="image/*,application/pdf,.txt" capture="environment"><span id="uploadLabel"></span></label>
+      <input id="text" autocomplete="off">
+      <button type="button" id="mic" aria-label="Speak">🎤</button>
+      <button type="submit" id="send"></button>
+    </form>
+    <p class="status" id="status"></p>
+  </section>
+  <aside class="case" id="case" hidden>
+    <h2 id="caseTitle"></h2>
+    <p class="authority" id="caseAuthority"></p>
+    <p class="next" id="caseNext"></p>
+    <h3 id="hFacts"></h3><ul id="caseFacts"></ul>
+    <h3 id="hDocs"></h3><ul id="caseDocs" class="docs"></ul>
+    <h3 id="hSteps"></h3><ol id="caseSteps"></ol>
+    <h3 id="hFindings"></h3><ul id="caseFindings"></ul>
+    <h3 id="hDraft"></h3>
+    <p class="note" id="draftNote"></p>
+    <textarea id="draft" rows="12"></textarea>
+    <div class="row"><button id="copy"></button><button id="download"></button></div>
+    <h3 id="hSources"></h3><ul id="caseSources" class="sources"></ul>
+  </aside>
+</main>
+<dialog id="srcDialog"><h3 id="srcTitle"></h3><blockquote id="srcQuote"></blockquote><p id="srcSummary"></p><p><a id="srcUrl" target="_blank" rel="noopener"></a></p><button id="srcClose">OK</button></dialog>
+<footer id="footer"></footer>
+<script src="/static/app.js"></script>
+</body>
+</html>

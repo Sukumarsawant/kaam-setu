@@ -1,0 +1,87 @@
+{
+  "pack": "Kaam Setu sample information pack: wages and provident fund, Maharashtra",
+  "retrieved": "2026-12-14",
+  "note": "Each entry keeps a short exact quote and the address it came from. Quotes were read on the date above and must be checked against the source before any real use. Replace this pack with the organiser's approved pack for the competition.",
+  "sources": [
+    {
+      "id": "COW-17",
+      "title": "Code on Wages, 2019, section 17: time limit for payment of wages",
+      "authority": "Parliament of India",
+      "url": "https://www.indiacode.nic.in/bitstream/123456789/15793/1/aA2019-29.pdf",
+      "quote": "before the expiry of the seventh day of the succeeding month",
+      "en": "Monthly wages must be paid before the end of the seventh day of the next month. A worker who leaves, resigns or is removed must be paid within two working days.",
+      "mr": "मासिक पगार पुढील महिन्याच्या सातव्या दिवसाच्या आत दिला पाहिजे. काम सोडल्यास, राजीनामा दिल्यास किंवा काढून टाकल्यास दोन कामकाजाच्या दिवसांत पगार दिला पाहिजे.",
+      "hi": "मासिक वेतन अगले महीने के सातवें दिन से पहले दिया जाना चाहिए। काम छोड़ने, इस्तीफ़ा देने या निकाले जाने पर दो कार्य दिवसों में वेतन देना होता है।"
+    },
+    {
+      "id": "COW-17-2",
+      "title": "Code on Wages, 2019, section 17(2): payment on leaving",
+      "authority": "Parliament of India",
+      "url": "https://www.indiacode.nic.in/bitstream/123456789/15793/1/aA2019-29.pdf",
+      "quote": "within two working days of his removal, dismissal, retrenchment or, as the case may be, his resignation",
+      "en": "When a worker is removed, dismissed, retrenched or resigns, the wages due must be paid within two working days.",
+      "mr": "कामगाराला काढून टाकल्यास, बडतर्फ केल्यास, कपात केल्यास किंवा त्याने राजीनामा दिल्यास, देय पगार दोन कामकाजाच्या दिवसांत दिला पाहिजे.",
+      "hi": "कामगार को हटाए जाने, बर्ख़ास्त किए जाने, छंटनी होने या इस्तीफ़ा देने पर बकाया वेतन दो कार्य दिवसों में देना होता है।"
+    },
+    {
+      "id": "COW-18",
+      "title": "Code on Wages, 2019, section 18(3): limit on deductions",
+      "authority": "Parliament of India",
+      "url": "https://www.indiacode.nic.in/bitstream/123456789/15793/1/aA2019-29.pdf",
+      "quote": "shall not exceed fifty per cent. of such wages",
+      "en": "The total deductions allowed under section 18(2) in one wage period must not be more than fifty per cent of the wages.",
+      "mr": "कलम 18(2) खाली एका पगार कालावधीत केलेल्या एकूण कपाती पगाराच्या पन्नास टक्क्यांपेक्षा जास्त असू नयेत.",
+      "hi": "धारा 18(2) के तहत एक वेतन अवधि में कुल कटौती वेतन के पचास प्रतिशत से अधिक नहीं होनी चाहिए।"
+    },
+    {
+      "id": "COW-45",
+      "title": "Code on Wages, 2019, section 45: claims",
+      "authority": "Parliament of India",
+      "url": "https://www.indiacode.nic.in/bitstream/123456789/15793/1/aA2019-29.pdf",
+      "quote": "within a period of three years from the date on which claims referred to in sub-section (1) arises",
+      "en": "A claim under the Code is heard by an authority appointed by the government. The worker, their registered trade union or the Inspector-cum-Facilitator can file it, within three years of when the claim arises.",
+      "mr": "संहितेखालील दावा सरकारने नेमलेल्या प्राधिकरणासमोर चालतो. कामगार, त्याची नोंदणीकृत कामगार संघटना किंवा निरीक्षक-नि-सुविधाकार दावा दाखल करू शकतात, दावा उद्भवल्यापासून तीन वर्षांच्या आत.",
+      "hi": "संहिता के तहत दावा सरकार द्वारा नियुक्त प्राधिकारी के सामने चलता है। कामगार, उसकी पंजीकृत ट्रेड यूनियन या निरीक्षक-सह-सुविधाकर्ता दावा उठने के तीन वर्ष के भीतर दाखिल कर सकते हैं।"
+    },
+    {
+      "id": "PIB-WAGESLIP",
+      "title": "Press Information Bureau note on the Code on Wages: wage slips",
+      "authority": "Government of India, Press Information Bureau",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251123703501.pdf",
+      "quote": "the employers shall provide wage slips, electronically or in physical form, on or before wage payment",
+      "en": "Employers must give a wage slip, on paper or electronically, on or before the day wages are paid.",
+      "mr": "मालकाने पगार देण्याच्या दिवशी किंवा त्याआधी पगार पावती (कागदी किंवा इलेक्ट्रॉनिक) दिली पाहिजे.",
+      "hi": "नियोक्ता को वेतन देने के दिन या उससे पहले वेतन पर्ची (काग़ज़ पर या इलेक्ट्रॉनिक) देनी होती है।"
+    },
+    {
+      "id": "EPF-6",
+      "title": "Employees' Provident Funds and Miscellaneous Provisions Act, 1952, section 6: contributions",
+      "authority": "Parliament of India",
+      "url": "https://www.indiacode.nic.in/bitstream/123456789/2152/1/a195219.pdf",
+      "quote": "the employees' contribution shall be equal to the contribution payable by the employer in respect of him",
+      "en": "The Act sets the employer's provident fund contribution as a percentage of basic wages, dearness allowance and retaining allowance, and the employee's contribution equals the employer's. The Act text gives ten per cent; many establishments deduct twelve per cent under a government notification, which this pack has not verified.",
+      "mr": "कायद्यानुसार भविष्य निर्वाह निधीचे योगदान मूळ वेतन, महागाई भत्ता आणि रिटेनिंग भत्ता यांच्या टक्केवारीने ठरते, आणि कामगाराचे योगदान मालकाइतकेच असते. कायद्याच्या मजकुरात दहा टक्के आहे; अनेक आस्थापनांत सरकारी अधिसूचनेनुसार बारा टक्के कापले जातात, जे या संग्रहात तपासलेले नाही.",
+      "hi": "क़ानून के अनुसार भविष्य निधि अंशदान मूल वेतन, महंगाई भत्ता और रिटेनिंग भत्ते के प्रतिशत से तय होता है, और कामगार का अंशदान नियोक्ता के बराबर होता है। क़ानून के पाठ में दस प्रतिशत है; कई प्रतिष्ठानों में सरकारी अधिसूचना के तहत बारह प्रतिशत कटता है, जिसकी इस संग्रह में पुष्टि नहीं की गई है।"
+    },
+    {
+      "id": "ESIC-RATE",
+      "title": "ESIC: contribution rates",
+      "authority": "Employees' State Insurance Corporation",
+      "url": "https://esic.gov.in/contribution",
+      "quote": "employee's contribution rate (w.e.f. 01.07.2019) is 0.75% of the wages",
+      "en": "Since 1 July 2019 the employee's ESI contribution is 0.75% of wages. Employees whose average daily wage is up to Rs. 176 do not pay the employee's share.",
+      "mr": "1 जुलै 2019 पासून कामगाराचे ESI योगदान पगाराच्या 0.75% आहे. ज्यांची सरासरी दैनिक मजुरी 176 रुपयांपर्यंत आहे त्यांना कामगाराचा हिस्सा भरावा लागत नाही.",
+      "hi": "1 जुलाई 2019 से कामगार का ESI अंशदान वेतन का 0.75% है। जिनकी औसत दैनिक मज़दूरी 176 रुपये तक है, उन्हें कामगार का हिस्सा नहीं देना होता।"
+    },
+    {
+      "id": "EPFIGMS",
+      "title": "EPFiGMS: EPFO's grievance portal",
+      "authority": "Employees' Provident Fund Organisation",
+      "url": "https://epfigms.gov.in/",
+      "quote": "Grievance can be lodged by PF member, EPS Pensioner, Employer and Others",
+      "en": "EPFiGMS is EPFO's portal for grievances about its services. A PF member can file a grievance online using their UAN, with OTP verification, and gets a registration number by SMS and email. It is also available in the UMANG app under EPFO services.",
+      "mr": "EPFiGMS हे EPFO च्या सेवांबद्दल तक्रारींसाठीचे पोर्टल आहे. PF सदस्य आपल्या UAN वापरून ऑनलाइन तक्रार करू शकतो, OTP ने पडताळणी होते आणि नोंदणी क्रमांक SMS व ईमेलने मिळतो. UMANG ॲपमध्ये EPFO सेवांखालीही हे उपलब्ध आहे.",
+      "hi": "EPFiGMS, EPFO की सेवाओं से जुड़ी शिकायतों का पोर्टल है। PF सदस्य अपने UAN से ऑनलाइन शिकायत कर सकता है, OTP से सत्यापन होता है और पंजीकरण संख्या SMS व ईमेल से मिलती है। यह UMANG ऐप में EPFO सेवाओं के तहत भी उपलब्ध है।"
+    }
+  ]
+}
